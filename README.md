@@ -2,7 +2,7 @@
 
 Official development toolkit for **[SearchAD: Large-Scale Rare Image Retrieval Dataset for Autonomous Driving](https://iis-esslingen.github.io/searchad/)** — accepted at **CVPR 2026**.
 
-*Felix Embacher, Jonas Uhrig, Marius Cordts, Markus Enzweiler*<br>
+*[Felix Embacher](https://felixembacher.github.io), Jonas Uhrig, Marius Cordts, Markus Enzweiler*<br>
 *Mercedes-Benz AG &amp; Esslingen University of Applied Sciences*
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv%3A2604.08008-b31b1b)](https://arxiv.org/abs/2604.08008)
